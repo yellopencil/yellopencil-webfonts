@@ -1,0 +1,11 @@
+Official page: https://hada-type.com/levelup
+Upstream: https://github.com/hada0127/hada-type-levelup/releases/tag/v2026.10.21
+Original WOFF2 files from supplied package, unchanged.
+
+SHA256:
+ac99b3f456e41a1c5ba0b56cf825537d5c584a6190061919d378fd3038ded396  LevelUp-Regular.woff2
+928e9e3be7e38a19b53fba661925769b15ea8f878a8b68c0e5b508badff1343b  LevelUp-SemiBold.woff2
+5296e829092538d60fe2daa4d13b939191be6058c577a8d930b562a418bd6bc1  LevelUp-Bold.woff2
+864614aef0d19b87282c0724e04d137eb1b910ab2140379f7cbff15d3714f2b5  LevelUp-Italic.woff2
+08b434bf88b701b035f09049a9b3d9ce6b35daf37885ccdaaa264604047356dd  LevelUp-SemiBoldItalic.woff2
+cbce32c16268f94a889d8beda9aa6b73c9886ccec414ae7d1d167811706deb5b  LevelUp-BoldItalic.woff2

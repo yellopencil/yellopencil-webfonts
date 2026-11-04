@@ -757,3 +757,11 @@ Medium TTF는 브라우저 OTS 검사에서 kern 테이블 오류가 발생하�
 ```
 
 적용 클래스: `chai-hwaljjak-font`. `font-weight: 400`, `500`, `700`, `800`으로 굵기를 선택합니다.
+
+## 레벨업 (LevelUp)
+
+- 공식 배포: https://hada-type.com/levelup
+- SIL Open Font License 1.1. 라이선스와 원본 저작권 고지: `licenses/levelup/`
+- 원본 WOFF2 6종: 400·600·700, 각각 정체와 이탤릭
+- 패밀리: `LevelUp`, 적용 클래스: `levelup-font`
+- 버전 고정 CSS: https://cdn.jsdelivr.net/gh/yellopencil/yellopencil-webfonts@v1.49.0/fonts/levelup/font.css
