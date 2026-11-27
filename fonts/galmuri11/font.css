@@ -1,0 +1,33 @@
+/* Copyright (c) 2019–2025 Lee Minseo (quiple@quiple.dev).
+ * SIL Open Font License 1.1. See ../../licenses/galmuri11/LICENSE.txt.
+ */
+@font-face {
+  font-family: 'Galmuri11';
+  src: url('https://cdn.jsdelivr.net/gh/yellopencil/yellopencil-webfonts@v1.50.0/fonts/galmuri11/Galmuri11.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-stretch: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Galmuri11';
+  src: url('https://cdn.jsdelivr.net/gh/yellopencil/yellopencil-webfonts@v1.50.0/fonts/galmuri11/Galmuri11-Bold.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-stretch: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Galmuri11';
+  src: url('https://cdn.jsdelivr.net/gh/yellopencil/yellopencil-webfonts@v1.50.0/fonts/galmuri11/Galmuri11-Condensed.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-stretch: condensed;
+  font-display: swap;
+}
+
+.galmuri11-font {
+  font-family: 'Galmuri11', sans-serif !important;
+}

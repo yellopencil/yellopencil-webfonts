@@ -765,3 +765,16 @@ Medium TTF는 브라우저 OTS 검사에서 kern 테이블 오류가 발생하�
 - 원본 WOFF2 6종: 400·600·700, 각각 정체와 이탤릭
 - 패밀리: `LevelUp`, 적용 클래스: `levelup-font`
 - 버전 고정 CSS: https://cdn.jsdelivr.net/gh/yellopencil/yellopencil-webfonts@v1.49.0/fonts/levelup/font.css
+
+## 갈무리11 (Galmuri11)
+
+- 제작자: Lee Minseo / quiple
+- 공식 배포: https://quiple.dev/font/galmuri
+- 원본 버전: v2.40.4, 제작자가 제공한 WOFF2를 변환 없이 사용
+- 라이선스: SIL Open Font License 1.1. 저작권 고지와 전문을 포함한 재배포·웹폰트 제공 가능, 폰트 단독 유료 판매 금지
+- 패밀리: `Galmuri11`, Regular 400 / Bold 700
+- Condensed는 400 굵기의 좁은 폭 변형이며 `font-stretch: condensed`로 선택합니다. 기본 폭은 `font-stretch: normal`입니다.
+- 적용 클래스: `galmuri11-font`
+- 라이선스 전문: `licenses/galmuri11/LICENSE.txt`
+- 원본 출처·굵기·폭·해시 및 공식 CSS 참고본: `licenses/galmuri11/`
+- 버전 고정 CSS: https://cdn.jsdelivr.net/gh/yellopencil/yellopencil-webfonts@v1.50.0/fonts/galmuri11/font.css

@@ -1,0 +1,14 @@
+Official page: https://quiple.dev/font/galmuri
+Release: https://github.com/quiple/galmuri/releases/tag/v2.40.4
+Archive: https://github.com/quiple/galmuri/releases/download/v2.40.4/Galmuri-v2.40.4.zip
+License: SIL Open Font License 1.1
+Original WOFF2 binaries and LICENSE.txt copied unchanged.
+Regular: weight 400, width 5 (normal)
+Bold: weight 700, width 5 (normal)
+Condensed: weight 400, width 3 (condensed)
+Official galmuri.css preserved as UPSTREAM.css for reference, not a standalone stylesheet.
+
+SHA256:
+0cfd6ce25b9f531fab677a604d96bc062cc139166880a086da3b4d72b1bb2492  Galmuri11-Bold.woff2
+1cdec29c0c965922fbb199c7011b5723368fec0954c8730098de0b5b98c929b2  Galmuri11-Condensed.woff2
+8bad9322b3340bfb5cb26cb00f4752bf4c8e7d1b526bb07205f4af458eebed31  Galmuri11.woff2
