@@ -777,4 +777,5 @@ Medium TTF는 브라우저 OTS 검사에서 kern 테이블 오류가 발생하�
 - 적용 클래스: `galmuri11-font`
 - 라이선스 전문: `licenses/galmuri11/LICENSE.txt`
 - 원본 출처·굵기·폭·해시 및 공식 CSS 참고본: `licenses/galmuri11/`
-- 버전 고정 CSS: https://cdn.jsdelivr.net/gh/yellopencil/yellopencil-webfonts@v1.50.0/fonts/galmuri11/font.css
+- 적용 CSS 소스: `fonts/galmuri11/font.css` (v1.50.1)
+- jsDelivr의 저장소 50MB 제한으로 일부 폰트 요청이 차단되어, 폰트 URL은 GitHub Raw의 v1.50.0 원본 파일로 고정합니다. CSS 내용을 복사해 사용하면 됩니다.

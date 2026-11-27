@@ -1055,7 +1055,7 @@
  */
 @font-face {
   font-family: 'Galmuri11';
-  src: url('https://cdn.jsdelivr.net/gh/yellopencil/yellopencil-webfonts@v1.50.0/fonts/galmuri11/Galmuri11.woff2') format('woff2');
+  src: url('https://raw.githubusercontent.com/yellopencil/yellopencil-webfonts/v1.50.0/fonts/galmuri11/Galmuri11.woff2') format('woff2');
   font-weight: 400;
   font-style: normal;
   font-stretch: normal;
@@ -1064,7 +1064,7 @@
 
 @font-face {
   font-family: 'Galmuri11';
-  src: url('https://cdn.jsdelivr.net/gh/yellopencil/yellopencil-webfonts@v1.50.0/fonts/galmuri11/Galmuri11-Bold.woff2') format('woff2');
+  src: url('https://raw.githubusercontent.com/yellopencil/yellopencil-webfonts/v1.50.0/fonts/galmuri11/Galmuri11-Bold.woff2') format('woff2');
   font-weight: 700;
   font-style: normal;
   font-stretch: normal;
@@ -1073,7 +1073,7 @@
 
 @font-face {
   font-family: 'Galmuri11';
-  src: url('https://cdn.jsdelivr.net/gh/yellopencil/yellopencil-webfonts@v1.50.0/fonts/galmuri11/Galmuri11-Condensed.woff2') format('woff2');
+  src: url('https://raw.githubusercontent.com/yellopencil/yellopencil-webfonts/v1.50.0/fonts/galmuri11/Galmuri11-Condensed.woff2') format('woff2');
   font-weight: 400;
   font-style: normal;
   font-stretch: condensed;
